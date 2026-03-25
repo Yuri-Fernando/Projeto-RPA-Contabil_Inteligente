@@ -1,5 +1,5 @@
 # Projeto-RPA-Contabil-Inteligente  
-## 🧠 AuditFlow – RPA Contábil Inteligente (v1)
+##  AuditFlow – RPA Contábil Inteligente (v1)
 
 Automação completa do processo de conciliação contábil com integração de dados, análise inteligente e governança corporativa.
 
@@ -7,7 +7,7 @@ O **AuditFlow** integra **RPA, ETL e IA** em um pipeline auditável, orientado a
 
 ---
 
-## 🎯 Origem do Projeto
+##  Origem do Projeto
 
 O AuditFlow nasceu a partir de um **case técnico de desafio prático em processo seletivo**, cujo objetivo era desenvolver uma **automação ponta a ponta de conciliação contábil**, demonstrando domínio em:
 
@@ -21,7 +21,7 @@ A partir desse desafio, o projeto evoluiu para um **pipeline completo, reutiliz�
 
 ---
 
-## 📘 Visão Geral
+##  Visão Geral
 
 O AuditFlow transforma um processo tradicionalmente **manual, lento e sujeito a erros** em um fluxo:
 
@@ -34,42 +34,42 @@ Com suporte a análises inteligentes e dashboards executivos.
 
 ---
 
-## 🧩 Cobertura de Competências
+##  Cobertura de Competências
 
-### 1️⃣ Automação de Processos (RPA)
+###  Automação de Processos (RPA)
 - Automação completa da conciliação contábil.
 - Extração, padronização, conciliação e exportação.
 - Logs automáticos e controle de execução.
 - Plano de fallback manual documentado.
 
-### 2️⃣ ETL e Integração de Dados
+###  ETL e Integração de Dados
 - Integração de ERP, planilhas e datasets públicos (Kaggle, BCB, IBM).
 - Limpeza, validação de schema e normalização em Python.
 - Pipeline reprodutível e confiável.
 
-### 3️⃣ IA Aplicada / Machine Learning
+###  IA Aplicada / Machine Learning
 - Detecção de anomalias em lançamentos contábeis.
 - Feature engineering e interpretabilidade (SHAP/LIME).
 - Roadmap para automação preditiva.
 
-### 4️⃣ Entendimento Contábil
+###  Entendimento Contábil
 - Foco em conciliação e fechamento mensal.
 - Modelo baseado em contas, lançamentos e extratos.
 - Tratamento explícito de riscos contábeis.
 
-### 5️⃣ Inovação e BI
+###  Inovação e BI
 - Integração RPA + IA + BI.
 - Dashboards no Google Looker Studio.
 - KPIs de eficiência, qualidade e confiabilidade.
 
-### 6️⃣ Metodologia e Impacto
+###  Metodologia e Impacto
 - Redução de tempo: **6h → 40min**
 - Redução de erro humano: **3–5% → <0.2%**
 - Framework ágil com backlog, sprints e governança.
 
 ---
 
-## ⚙️ Stack Técnica
+## Stack Técnica
 
 | Camada | Tecnologias |
 |------|------------|
@@ -81,7 +81,7 @@ Com suporte a análises inteligentes e dashboards executivos.
 
 ---
 
-## 📂 Estrutura do Projeto
+##  Estrutura do Projeto
 
 ```text
 auditflow_rpa/
@@ -110,7 +110,7 @@ auditflow_rpa/
 ├── logs/
 └── README.md
 
-📊 Indicadores de Impacto:
+ Indicadores de Impacto:
 | Indicador                  | Antes (Manual) | Depois (RPA) |
 | -------------------------- | -------------- | ------------ |
 | Tempo médio de conciliação | 6h             | 40min        |
@@ -119,7 +119,7 @@ auditflow_rpa/
 | Confiabilidade dos dados   | Média          | Alta         |
 
 
-🧭 Governança
+ Governança
 Papéis:
 Product Owner: Contabilidade
 Tech Owner: TI
@@ -131,7 +131,7 @@ Registro de divergências
 Versionamento em Git
 Plano de fallback manual documentado
 
-🚀 Roadmap v2
+ Roadmap v2
 Dashboards em tempo real (BigQuery + Looker)
 Notificações automáticas (Slack / Teams)
 Containerização (Docker)
