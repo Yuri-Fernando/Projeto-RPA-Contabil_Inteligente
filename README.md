@@ -1,90 +1,233 @@
-# Projeto-RPA-Contabil-Inteligente  
-##  AuditFlow – RPA Contábil Inteligente (v1)
+# Projeto-RPA-Contabil-Inteligente
 
-Automação completa do processo de conciliação contábil com integração de dados, análise inteligente e governança corporativa.
+### AuditFlow — RPA Contábil Inteligente v1 · RPA · ETL · Machine Learning · BI · Governança
 
-O **AuditFlow** integra **RPA, ETL e IA** em um pipeline auditável, orientado a dados e alinhado com práticas reais de ambientes corporativos, entregando eficiência operacional, confiabilidade nos fechamentos e governança completa.
+## Status
 
----
+🟢 **Concluído — Projeto de portfólio / Automação Contábil Inteligente**
 
-##  Origem do Projeto
+O **AuditFlow** é uma solução de automação para o processo de **conciliação contábil**, integrando RPA, ETL, Machine Learning, análise de dados, Business Intelligence e governança em um pipeline estruturado e auditável.
 
-O AuditFlow nasceu a partir de um **case técnico de desafio prático em processo seletivo**, cujo objetivo era desenvolver uma **automação ponta a ponta de conciliação contábil**, demonstrando domínio em:
-
-- RPA (Robotic Process Automation)  
-- Integração e transformação de dados (ETL)  
-- Inteligência Artificial aplicada à contabilidade  
-- Governança, controle de logs e fallback manual  
-- Data storytelling e tomada de decisão orientada a dados  
-
-A partir desse desafio, o projeto evoluiu para um **pipeline completo, reutilizável e auditável**, cobrindo todas as competências exigidas e se consolidando como um modelo de eficiência contábil baseada em dados.
+O projeto nasceu a partir de um **case técnico de desafio prático em processo seletivo** e evoluiu para uma implementação mais completa, organizada para demonstrar como automação de processos, inteligência aplicada e governança podem ser combinadas em um fluxo contábil orientado a dados.
 
 ---
 
-##  Visão Geral
+# Sobre o Projeto
 
-O AuditFlow transforma um processo tradicionalmente **manual, lento e sujeito a erros** em um fluxo:
+O AuditFlow transforma um processo tradicionalmente manual em um fluxo estruturado de:
 
-- Automatizado  
-- Rastreável  
-- Auditável  
-- Orientado a KPIs  
+```text
+Extração
+   ↓
+Padronização
+   ↓
+Validação
+   ↓
+Conciliação
+   ↓
+Detecção de Inconsistências
+   ↓
+Análise
+   ↓
+Exportação
+   ↓
+Dashboard / KPIs
+   ↓
+Governança / Auditoria
+```
 
-Com suporte a análises inteligentes e dashboards executivos.
-
----
-
-##  Cobertura de Competências
-
-###  Automação de Processos (RPA)
-- Automação completa da conciliação contábil.
-- Extração, padronização, conciliação e exportação.
-- Logs automáticos e controle de execução.
-- Plano de fallback manual documentado.
-
-###  ETL e Integração de Dados
-- Integração de ERP, planilhas e datasets públicos (Kaggle, BCB, IBM).
-- Limpeza, validação de schema e normalização em Python.
-- Pipeline reprodutível e confiável.
-
-###  IA Aplicada / Machine Learning
-- Detecção de anomalias em lançamentos contábeis.
-- Feature engineering e interpretabilidade (SHAP/LIME).
-- Roadmap para automação preditiva.
-
-###  Entendimento Contábil
-- Foco em conciliação e fechamento mensal.
-- Modelo baseado em contas, lançamentos e extratos.
-- Tratamento explícito de riscos contábeis.
-
-###  Inovação e BI
-- Integração RPA + IA + BI.
-- Dashboards no Google Looker Studio.
-- KPIs de eficiência, qualidade e confiabilidade.
-
-###  Metodologia e Impacto
-- Redução de tempo: **6h → 40min**
-- Redução de erro humano: **3–5% → <0.2%**
-- Framework ágil com backlog, sprints e governança.
+A proposta combina automação operacional com mecanismos de controle, rastreabilidade e análise inteligente.
 
 ---
 
-## Stack Técnica
+# Objetivo
+
+O projeto foi desenvolvido para demonstrar uma abordagem end-to-end para automação de conciliação contábil, contemplando:
+
+- Automação de tarefas repetitivas;
+- Integração de múltiplas fontes de dados;
+- Padronização e validação;
+- Conciliação de lançamentos;
+- Detecção de anomalias;
+- Geração de indicadores;
+- Registro de logs;
+- Controle de execução;
+- Fallback manual;
+- Governança;
+- Visualização executiva.
+
+---
+
+# Origem do Projeto
+
+O AuditFlow surgiu a partir de um **case técnico de processo seletivo**, cujo desafio envolvia a construção de uma automação ponta a ponta para conciliação contábil.
+
+O projeto foi posteriormente ampliado para incorporar:
+
+- RPA;
+- ETL;
+- IA aplicada;
+- BI;
+- Governança;
+- Data storytelling;
+- Controle de execução;
+- Estrutura reutilizável.
+
+Essa evolução permitiu transformar o case inicial em um projeto mais abrangente de automação financeira orientada a dados.
+
+---
+
+# Funcionalidades
+
+## Automação Contábil
+
+- Extração de dados;
+- Padronização de informações;
+- Conciliação automática;
+- Validação de registros;
+- Exportação dos resultados;
+- Geração de logs de execução.
+
+## ETL
+
+O pipeline trabalha com diferentes fontes de dados, incluindo:
+
+- ERP;
+- Planilhas;
+- Extratos;
+- Datasets públicos.
+
+Processos envolvidos:
+
+```text
+Ingestão
+   ↓
+Limpeza
+   ↓
+Validação de Schema
+   ↓
+Normalização
+   ↓
+Consolidação
+   ↓
+Conciliação
+```
+
+---
+
+# IA e Machine Learning
+
+A camada de inteligência é utilizada para apoiar a identificação de inconsistências e anomalias contábeis.
+
+### Recursos
+
+- Feature Engineering;
+- Detecção de anomalias;
+- Interpretabilidade;
+- SHAP;
+- LIME;
+- Estrutura preparada para evolução de modelos preditivos.
+
+---
+
+# Business Intelligence
+
+O projeto utiliza **Google Looker Studio** para disponibilizar indicadores e visualizações relacionadas ao processo.
+
+### Indicadores
+
+- Eficiência operacional;
+- Qualidade dos dados;
+- Confiabilidade;
+- Divergências;
+- Cobertura da automação.
+
+---
+
+# Governança
+
+A solução possui mecanismos para aumentar a rastreabilidade e o controle do processo.
+
+### Papéis
+
+| Papel | Responsabilidade |
+|---|---|
+| **Product Owner** | Contabilidade |
+| **Tech Owner** | TI |
+| **Bot Operator** | Usuário final |
+
+### Controles
+
+- Logs automáticos;
+- Registro de divergências;
+- Versionamento em Git;
+- Documentação;
+- Fallback manual;
+- Registro das execuções.
+
+---
+
+# Arquitetura
+
+```text
+                ┌─────────────────────┐
+                │   Fontes de Dados   │
+                │ ERP / CSV / Sheets  │
+                └──────────┬──────────┘
+                           │
+                           ▼
+                ┌─────────────────────┐
+                │    ETL / RPA Layer  │
+                │ Extract / Transform │
+                │ Validate / Normalize│
+                └──────────┬──────────┘
+                           │
+                           ▼
+                ┌─────────────────────┐
+                │   Conciliação       │
+                │ Contábil            │
+                └──────────┬──────────┘
+                           │
+                 ┌─────────┴─────────┐
+                 ▼                   ▼
+       ┌──────────────────┐  ┌──────────────────┐
+       │ IA / Anomaly     │  │ Governance       │
+       │ Detection        │  │ Logs / Controls  │
+       └────────┬─────────┘  └────────┬─────────┘
+                │                     │
+                └─────────┬───────────┘
+                          ▼
+                 ┌──────────────────┐
+                 │ BI / Dashboard   │
+                 │ Looker Studio    │
+                 └──────────────────┘
+```
+
+---
+
+# Stack Tecnológica
 
 | Camada | Tecnologias |
-|------|------------|
-| RPA & Orquestração | Python (pandas, openpyxl, logging) |
-| IA / ML | scikit-learn, SHAP, pickle |
-| ETL | CSV, JSON, gspread |
-| BI | Google Looker Studio, BigQuery |
-| Governança | Git, logs, documentação, fallback |
+|---|---|
+| RPA / Orquestração | Python |
+| Manipulação de dados | pandas |
+| Arquivos | openpyxl |
+| Logging | Python logging |
+| Machine Learning | scikit-learn |
+| Explainable AI | SHAP · LIME |
+| ETL | CSV · JSON · gspread |
+| BI | Google Looker Studio |
+| Analytics | BigQuery |
+| Governança | Git · Logs · Documentação |
+| Model Persistence | pickle |
 
 ---
 
-##  Estrutura do Projeto
+# Estrutura do Projeto
 
 ```text
 auditflow_rpa/
+│
 ├── data/
 │   ├── fontes_reais/
 │   ├── contabilidade_erp.csv
@@ -109,39 +252,355 @@ auditflow_rpa/
 ├── docs/
 ├── logs/
 └── README.md
+```
 
- Indicadores de Impacto:
-| Indicador                  | Antes (Manual) | Depois (RPA) |
-| -------------------------- | -------------- | ------------ |
-| Tempo médio de conciliação | 6h             | 40min        |
-| Taxa de erro humano        | 3–5%           | <0.2%        |
-| Cobertura automatizada     | 85%            | 99.8%        |
-| Confiabilidade dos dados   | Média          | Alta         |
+---
 
+# Componentes Principais
 
- Governança
-Papéis:
-Product Owner: Contabilidade
-Tech Owner: TI
-Bot Operator: Usuário final
+## `src/rpa/`
 
-Controles:
-Logs automáticos por execução
-Registro de divergências
-Versionamento em Git
-Plano de fallback manual documentado
+Responsável pelas etapas de automação do processo:
 
- Roadmap v2
-Dashboards em tempo real (BigQuery + Looker)
-Notificações automáticas (Slack / Teams)
-Containerização (Docker)
-Logs centralizados
-Previsão de inconsistências
+- Extração;
+- Padronização;
+- Conciliação;
+- Exportação.
 
-📈 Conclusões
-O AuditFlow demonstra que automação contábil não é apenas ganho operacional, mas um salto de maturidade analítica:
+## `src/ia/`
 
-Mais eficiência
-Mais confiança nos dados
-Mais governança
-Melhor tomada de decisão
+Responsável pela camada de inteligência:
+
+- Feature Engineering;
+- Análise;
+- Detecção de anomalias;
+- Explicabilidade.
+
+## `src/bi/`
+
+Responsável pela preparação dos dados e indicadores destinados ao dashboard.
+
+## `src/utils/`
+
+Funções auxiliares e componentes de suporte.
+
+## `pipeline_main.py`
+
+Orquestração do fluxo principal.
+
+---
+
+# Modelagem do Processo
+
+O projeto documenta o processo em duas visões:
+
+```text
+AS-IS
+```
+
+Representação do processo original e manual.
+
+```text
+TO-BE
+```
+
+Representação do processo automatizado com RPA, validações e governança.
+
+Essa modelagem permite visualizar as mudanças introduzidas pela automação.
+
+---
+
+# Indicadores de Impacto
+
+Resultados documentados no projeto:
+
+| Indicador | Antes (Manual) | Depois (RPA) |
+|---|---:|---:|
+| Tempo médio de conciliação | **6h** | **40 min** |
+| Taxa de erro humano | **3–5%** | **<0,2%** |
+| Cobertura automatizada | **85%** | **99,8%** |
+| Confiabilidade dos dados | Média | Alta |
+
+Esses valores correspondem aos resultados apresentados no escopo do projeto/case e devem ser interpretados dentro do cenário experimental em que a solução foi desenvolvida.
+
+---
+
+# Fluxo de Conciliação
+
+```text
+Dados ERP
+   +
+Dados Bancários
+   ↓
+Padronização
+   ↓
+Validação
+   ↓
+Matching / Conciliação
+   ↓
+Divergências
+   ├── Conciliado
+   └── Inconsistente
+             ↓
+        IA / Análise
+             ↓
+        Classificação
+             ↓
+        Relatório
+```
+
+---
+
+# Fallback Manual
+
+O processo mantém uma alternativa manual para casos que não possam ser resolvidos automaticamente.
+
+```text
+Automação
+   ↓
+Validação
+   ↓
+Resultado
+   ├── Conciliado → Finaliza
+   └── Divergência / Exceção
+             ↓
+        Fallback Manual
+```
+
+Esse mecanismo aumenta a capacidade de controle em situações não previstas pelo fluxo automatizado.
+
+---
+
+# BI e Data Storytelling
+
+A camada de BI foi pensada para transformar os resultados operacionais em informações de acompanhamento.
+
+O dashboard pode apresentar:
+
+- Tempo de processamento;
+- Quantidade de registros;
+- Quantidade de divergências;
+- Cobertura da automação;
+- Indicadores de qualidade;
+- Indicadores de confiabilidade.
+
+---
+
+# Como Executar
+
+## Requisitos
+
+- Python;
+- Dependências definidas no projeto;
+- Acesso às fontes de dados necessárias;
+- Configuração das integrações utilizadas.
+
+## Instalação
+
+```bash
+git clone <repo-url>
+cd Projeto-RPA-Contabil_Inteligente
+pip install -r requirements.txt
+```
+
+## Execução
+
+Execute o pipeline principal:
+
+```bash
+python src/pipeline_main.py
+```
+
+A estrutura do projeto também disponibiliza notebooks e componentes específicos para exploração das etapas.
+
+---
+
+# Dados e Integrações
+
+O pipeline pode trabalhar com fontes como:
+
+- CSV;
+- Planilhas;
+- ERP;
+- Google Sheets;
+- Datasets públicos.
+
+Integrações mencionadas no projeto:
+
+- Kaggle;
+- BCB;
+- IBM;
+- Google Sheets;
+- BigQuery;
+- Looker Studio.
+
+---
+
+# O que este projeto demonstra
+
+- Automação de processos financeiros;
+- RPA;
+- ETL;
+- Data Engineering;
+- Machine Learning;
+- Anomaly Detection;
+- Explainable AI;
+- BI;
+- Data Storytelling;
+- Governança;
+- Audit Trail;
+- Logging;
+- Fallback manual;
+- Modelagem de processos;
+- Integração de múltiplas fontes;
+- Automação orientada a dados.
+
+---
+
+# Casos de Uso
+
+### Conciliação Contábil
+
+Automação da comparação entre lançamentos e fontes financeiras.
+
+### Fechamento Financeiro
+
+Apoio à redução do esforço operacional no fechamento.
+
+### Detecção de Inconsistências
+
+Identificação de padrões anômalos e divergências.
+
+### Governança
+
+Rastreabilidade das execuções e controle das exceções.
+
+### BI Financeiro
+
+Transformação dos resultados da automação em indicadores para acompanhamento.
+
+---
+
+# Limitações
+
+- Os resultados apresentados estão associados ao cenário em que o projeto foi desenvolvido;
+- As fontes de dados dependem da configuração do ambiente;
+- Os modelos de detecção de anomalias dependem das características dos dados;
+- A cobertura automatizada depende das regras implementadas;
+- O projeto não representa uma implantação contábil corporativa real;
+- Integrações com sistemas externos podem exigir adaptações.
+
+---
+
+# Melhorias Futuras
+
+### Dashboard
+
+- Dashboards em tempo real;
+- Integração ampliada com BigQuery;
+- Evolução dos painéis no Looker Studio.
+
+### Notificações
+
+- Slack;
+- Microsoft Teams;
+- Alertas automáticos de divergências.
+
+### Infraestrutura
+
+- Containerização com Docker;
+- Logs centralizados;
+- Monitoramento das execuções.
+
+### IA
+
+- Previsão de inconsistências;
+- Modelos mais avançados;
+- Detecção de padrões temporais;
+- Priorização automática de divergências.
+
+### Governança
+
+- Auditoria centralizada;
+- Métricas históricas;
+- Monitoramento contínuo;
+- Versionamento ampliado dos modelos.
+
+---
+
+# Roadmap v2
+
+```text
+v1
+├── RPA
+├── ETL
+├── IA
+├── BI
+└── Governança
+
+        ↓
+
+v2
+├── Dashboards em tempo real
+├── BigQuery + Looker
+├── Slack / Teams
+├── Docker
+├── Logs centralizados
+└── Previsão de inconsistências
+```
+
+---
+
+# Conclusões
+
+O AuditFlow demonstra como a integração entre **RPA, ETL, IA, BI e governança** pode transformar um processo contábil em um fluxo mais estruturado, rastreável e orientado a dados.
+
+Principais dimensões demonstradas:
+
+- Mais eficiência operacional;
+- Maior controle sobre os dados;
+- Redução de tarefas manuais;
+- Maior rastreabilidade;
+- Detecção de inconsistências;
+- Suporte à tomada de decisão.
+
+---
+
+# Status Final
+
+🟢 **Concluído — AuditFlow RPA Contábil Inteligente v1**
+
+A versão atual contempla:
+
+- ✅ Automação da conciliação contábil;
+- ✅ Integração de múltiplas fontes;
+- ✅ ETL;
+- ✅ Validação e normalização;
+- ✅ Detecção de anomalias;
+- ✅ SHAP / LIME;
+- ✅ Dashboards;
+- ✅ KPIs;
+- ✅ Logs de execução;
+- ✅ Governança;
+- ✅ Fallback manual;
+- ✅ Processos AS-IS / TO-BE;
+- ✅ Estrutura modular;
+- ✅ Documentação.
+
+As funcionalidades listadas no roadmap representam a evolução planejada para versões futuras.
+
+---
+
+# Licença
+
+Consulte a licença definida no repositório.
+
+---
+
+# Autor
+
+**Yuri Fernando Dubbern**
+
+AI/ML Engineer · Intelligent Automation · RPA · Data Engineering · Machine Learning · BI
+
+[LinkedIn](https://www.linkedin.com/in/yuridubbern) · [GitHub](https://github.com/Yuri-Fernando) · [Lattes](http://lattes.cnpq.br/7151392692642166) · [Linktree](https://linktr.ee/yuri.f.dubbern)
