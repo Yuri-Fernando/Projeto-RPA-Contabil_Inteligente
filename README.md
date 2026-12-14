@@ -18,24 +18,10 @@ O projeto nasceu a partir de um **case técnico de desafio prático em processo 
 
 O AuditFlow transforma um processo tradicionalmente manual em um fluxo estruturado de:
 
-```text
-Extração
-   ↓
-Padronização
-   ↓
-Validação
-   ↓
-Conciliação
-   ↓
-Detecção de Inconsistências
-   ↓
-Análise
-   ↓
-Exportação
-   ↓
-Dashboard / KPIs
-   ↓
-Governança / Auditoria
+```mermaid
+flowchart LR
+    A[Extração] --> B[Padronização] --> C[Validação] --> D[Conciliação] --> E[Detecção de inconsistências]
+    E --> F[Análise] --> G[Exportação] --> H[Dashboard / KPIs] --> I[Governança / Auditoria]
 ```
 
 A proposta combina automação operacional com mecanismos de controle, rastreabilidade e análise inteligente.
@@ -81,38 +67,14 @@ O projeto foi desenvolvido para demonstrar uma abordagem end-to-end para automa�
 
 ## 🏗️ Arquitetura
 
-```text
-                ┌─────────────────────┐
-                │   Fontes de Dados   │
-                │ ERP / CSV / Sheets  │
-                └──────────┬──────────┘
-                           │
-                           ▼
-                ┌─────────────────────┐
-                │    ETL / RPA Layer  │
-                │ Extract / Transform │
-                │ Validate / Normalize│
-                └──────────┬──────────┘
-                           │
-                           ▼
-                ┌─────────────────────┐
-                │   Conciliação       │
-                │ Contábil            │
-                └──────────┬──────────┘
-                           │
-                 ┌─────────┴─────────┐
-                 ▼                   ▼
-       ┌──────────────────┐  ┌──────────────────┐
-       │ IA / Anomaly     │  │ Governance       │
-       │ Detection        │  │ Logs / Controls  │
-       └────────┬─────────┘  └────────┬─────────┘
-                │                     │
-                └─────────┬───────────┘
-                          ▼
-                 ┌──────────────────┐
-                 │ BI / Dashboard   │
-                 │ Looker Studio    │
-                 └──────────────────┘
+```mermaid
+flowchart TD
+    S["Fontes de dados<br/>ERP / CSV / Sheets"] --> E["ETL / RPA<br/>extrair, transformar, validar, normalizar"]
+    E --> C["Conciliação contábil"]
+    C --> IA["IA / detecção de anomalias"]
+    C --> G["Governança<br/>logs e controles"]
+    IA --> BI["BI / dashboard<br/>Looker Studio"]
+    G --> BI
 ```
 
 ---
@@ -139,44 +101,22 @@ O pipeline trabalha com diferentes fontes de dados, incluindo:
 
 Processos envolvidos:
 
-```text
-Ingestão
-   ↓
-Limpeza
-   ↓
-Validação de Schema
-   ↓
-Normalização
-   ↓
-Consolidação
-   ↓
-Conciliação
+```mermaid
+flowchart LR
+    A[Ingestão] --> B[Limpeza] --> C[Validação de schema] --> D[Normalização] --> E[Consolidação] --> F[Conciliação]
 ```
 
 ---
 
 ## ⚙️ Funcionamento — Fluxo de Conciliação
 
-```text
-Dados ERP
-   +
-Dados Bancários
-   ↓
-Padronização
-   ↓
-Validação
-   ↓
-Matching / Conciliação
-   ↓
-Divergências
-   ├── Conciliado
-   └── Inconsistente
-             ↓
-        IA / Análise
-             ↓
-        Classificação
-             ↓
-        Relatório
+```mermaid
+flowchart TD
+    ERP[Dados ERP] --> P[Padronização]
+    BANCO[Dados bancários] --> P
+    P --> V[Validação] --> M[Matching / conciliação] --> D{Divergência?}
+    D -->|não| OK[Conciliado]
+    D -->|sim| IA[IA / análise] --> CL[Classificação] --> R[Relatório]
 ```
 
 ---
@@ -185,16 +125,11 @@ Divergências
 
 O processo mantém uma alternativa manual para casos que não possam ser resolvidos automaticamente.
 
-```text
-Automação
-   ↓
-Validação
-   ↓
-Resultado
-   ├── Conciliado → Finaliza
-   └── Divergência / Exceção
-             ↓
-        Fallback Manual
+```mermaid
+flowchart LR
+    A[Automação] --> V[Validação] --> R{Resultado}
+    R -->|conciliado| F[Finaliza]
+    R -->|divergência / exceção| M[Fallback manual]
 ```
 
 Esse mecanismo aumenta a capacidade de controle em situações não previstas pelo fluxo automatizado.
@@ -323,10 +258,10 @@ O dashboard pode apresentar:
 
 ## 🖼️ Evidências
 
-<p align="center"><a href="Captura%20de%20tela%202025-11-13%20155603.jpg"><img src="Captura%20de%20tela%202025-11-13%20155603.jpg" width="640" alt="Captura de tela do projeto (13/11/2025)"></a><br><sub>Captura de tela do projeto (13/11/2025)</sub></p>
-<p align="center"><a href="Captura%20de%20tela%202025-11-13%20160625.jpg"><img src="Captura%20de%20tela%202025-11-13%20160625.jpg" width="640" alt="Captura de tela do projeto (13/11/2025)"></a><br><sub>Captura de tela do projeto (13/11/2025)</sub></p>
-<p align="center"><a href="Captura%20de%20tela%202025-11-13%20160711.jpg"><img src="Captura%20de%20tela%202025-11-13%20160711.jpg" width="640" alt="Captura de tela do projeto (13/11/2025)"></a><br><sub>Captura de tela do projeto (13/11/2025)</sub></p>
-<p align="center"><a href="Captura%20de%20tela%202025-11-13%20160752.jpg"><img src="Captura%20de%20tela%202025-11-13%20160752.jpg" width="640" alt="Captura de tela do projeto (13/11/2025)"></a><br><sub>Captura de tela do projeto (13/11/2025)</sub></p>
+<p align="center"><a href="docs/Captura%20de%20tela%202025-11-13%20155603.jpg"><img src="docs/Captura%20de%20tela%202025-11-13%20155603.jpg" width="100%" alt="Captura de tela do projeto (13/11/2025)"></a><br><sub>Captura de tela do projeto (13/11/2025)</sub></p>
+<p align="center"><a href="docs/Captura%20de%20tela%202025-11-13%20160625.jpg"><img src="docs/Captura%20de%20tela%202025-11-13%20160625.jpg" width="100%" alt="Captura de tela do projeto (13/11/2025)"></a><br><sub>Captura de tela do projeto (13/11/2025)</sub></p>
+<p align="center"><a href="docs/Captura%20de%20tela%202025-11-13%20160711.jpg"><img src="docs/Captura%20de%20tela%202025-11-13%20160711.jpg" width="100%" alt="Captura de tela do projeto (13/11/2025)"></a><br><sub>Captura de tela do projeto (13/11/2025)</sub></p>
+<p align="center"><a href="docs/Captura%20de%20tela%202025-11-13%20160752.jpg"><img src="docs/Captura%20de%20tela%202025-11-13%20160752.jpg" width="100%" alt="Captura de tela do projeto (13/11/2025)"></a><br><sub>Captura de tela do projeto (13/11/2025)</sub></p>
 
 ---
 
@@ -377,23 +312,9 @@ Transformação dos resultados da automação em indicadores para acompanhamento
 
 ## 🗺️ Roadmap v2
 
-```text
-v1
-├── RPA
-├── ETL
-├── IA
-├── BI
-└── Governança
-
-        ↓
-
-v2
-├── Dashboards em tempo real
-├── BigQuery + Looker
-├── Slack / Teams
-├── Docker
-├── Logs centralizados
-└── Previsão de inconsistências
+```mermaid
+flowchart LR
+    V1["v1<br/>RPA · ETL · IA · BI · Governança"] --> V2["v2<br/>dashboards em tempo real · BigQuery + Looker<br/>Slack / Teams · Docker · logs centralizados<br/>previsão de inconsistências"]
 ```
 
 ---
@@ -436,32 +357,39 @@ v2
 
 ## ▶️ Como rodar localmente
 
-> Nesta revisão o código está em `RPA.rar` e o layout real usa `scripts/` (não `src/`), sem `requirements.txt` versionado; os notebooks `scripts/main.ipynb` e `scripts/fase1..fase5_*.ipynb` conduzem as etapas. Os comandos abaixo seguem a estrutura de referência e não foram verificados nesta revisão.
-
 ### Requisitos
 
-- Python;
-- Dependências definidas no projeto;
-- Acesso às fontes de dados necessárias;
-- Configuração das integrações utilizadas.
+- Python 3.10;
+- Dependências em [`requirements.txt`](requirements.txt) (pandas, numpy, scikit-learn, LightGBM, SHAP) e Jupyter para os notebooks;
+- Os dados de entrada (CSV do ERP, extrato bancário e as bases públicas em `fontes_reais/`) **não** são versionados.
 
 ### Instalação
 
 ```bash
 git clone https://github.com/Yuri-Fernando/Projeto-RPA-Contabil_Inteligente.git
 cd Projeto-RPA-Contabil_Inteligente
-pip install -r requirements.txt
+pip install -r requirements.txt jupyter
 ```
+
+### Dados
+
+Coloque os arquivos em `data/` (fases 1–2) e `data/fontes_reais/` (fases 3–4 e módulos de IA), ou aponte a variável
+`RPA_DATA_DIR` para a pasta de dados (ver [`.env.example`](.env.example)).
 
 ### Execução
 
-Execute o pipeline principal:
+O fluxo é conduzido por notebooks, executados a partir da própria pasta:
 
 ```bash
-python src/pipeline_main.py
+cd scripts
+jupyter lab   # fase1_conciliacao_basica → fase2_conciliacao_inteligente → fase3_ia_anomalias → fase4_dadosreais
 ```
 
-A estrutura do projeto também disponibiliza notebooks e componentes específicos para exploração das etapas.
+O orquestrador da camada de IA é `scripts/ia/pipeline_runner.ipynb` (abrir a partir de `scripts/ia/`), que usa os módulos
+`feature_engineering.py`, `ia_anomalias.py`, `explicabilidade.py`, `reconciliacao.py`, `recomendacao.py` e `insights.py`.
+
+O CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) compila os módulos (`python -m compileall`), roda flake8 para
+erros de sintaxe e nomes indefinidos e valida o JSON dos notebooks. O projeto não tem testes automatizados.
 
 ---
 
@@ -488,94 +416,47 @@ Integrações mencionadas no projeto:
 
 ## 📁 Estrutura do repositório
 
-Árvore atual do repositório — o código e os artefatos estão compactados em `RPA.rar`:
-
 ```text
 Projeto-RPA-Contabil_Inteligente/
-├── RPA.rar                                  # código e artefatos (ver conteúdo abaixo)
-├── RPA_Documentacao_Plano_Fallback_v1.pdf   # plano de fallback manual
-├── ci.yml                                   # definição de CI (na raiz)
-├── Captura de tela 2025-11-13 *.jpg         # capturas (4)
+├── scripts/
+│   ├── main.ipynb                          # notebook de entrada
+│   ├── fase1_conciliacao_basica.ipynb      # fase 1: conciliação básica
+│   ├── fase2_conciliacao_inteligente.ipynb # fase 2: conciliação inteligente
+│   ├── fase3_ia_anomalias.ipynb            # fase 3: anomalias com IA
+│   ├── fase4_dadosreais.ipynb              # fase 4: dados reais (data/fontes_reais)
+│   └── ia/
+│       ├── pipeline_runner.ipynb           # orquestra a camada de IA
+│       ├── feature_engineering.py
+│       ├── ia_anomalias.py
+│       ├── explicabilidade.py              # SHAP
+│       ├── reconciliacao.py
+│       ├── recomendacao.py
+│       └── insights.py
+├── json/                                   # exportações de planejamento (Notion e Data Studio)
+├── docs/                                   # plano de fallback (PDF) e capturas de tela
+├── .github/workflows/ci.yml                # CI: compileall + flake8 + validação de notebooks
+├── requirements.txt
+├── .env.example                            # só nomes de variáveis (RPA_DATA_DIR)
+├── LICENSE
 └── README.md
 ```
 
-Conteúdo de `RPA.rar` (resumo):
-
-```text
-docs/        arquitetura.md · governanca.md · backlog_sprint.md · case_final.pdf · pitch_90s.txt
-governance/  mapeamento_processo_AS_IS.bpmn · mapeamento_processo_TO_BE.bpmn · riscos_controles.xlsx · dicionario_dados.xlsx · backlogs
-json/        exportações Notion e Data Studio
-logs/        exec_rpa_log.txt · exec_ia_log.txt · pipeline_master_log.txt · exec_log.txt
-notebooks/   data_prep.ipynb · ia_treinamento.ipynb · bi_pipeline.ipynb
-scripts/     rpa/ (rpa_conciliacao, extrator_banco, integrador_erp, reconciliador) · ia/ (ia_anomalias, feature_engineering, explicabilidade, insights, recomendacao, bi/) · fase1..fase5 + main.ipynb
-utils/       logger.py · data_validation.py · helpers.py
-dashboard/   dashboard_overview.md · dashboard_metrics.csv · link do Looker Studio
-```
-
-Estrutura de referência do projeto (organização descrita no case):
-
-```text
-auditflow_rpa/
-│
-├── data/
-│   ├── fontes_reais/
-│   ├── contabilidade_erp.csv
-│   ├── planilha_banco.csv
-│   ├── relatorio_conciliacao.csv
-│   └── anomalias.csv
-│
-├── src/
-│   ├── rpa/
-│   ├── ia/
-│   ├── bi/
-│   ├── utils/
-│   └── pipeline_main.py
-│
-├── governance/
-│   ├── processos_AS_IS.bpmn
-│   ├── processos_TO_BE.bpmn
-│   └── riscos_controles.xlsx
-│
-├── dashboard/
-├── notebooks/
-├── docs/
-├── logs/
-└── README.md
-```
+Os dados (`data/`), os logs de execução e o modelo serializado não são versionados. Diretórios que existiam só como
+esqueleto vazio no pacote original (`rpa/`, `utils/`, `governance/`, `dashboard/`, `notebooks/`) não foram incluídos:
+o código implementado está em `scripts/`.
 
 ---
 
 ## Componentes Principais
 
-### `src/rpa/`
+### Notebooks `scripts/fase*.ipynb`
 
-Responsável pelas etapas de automação do processo:
+Etapas de automação do processo: extração, padronização, conciliação, detecção de anomalias e exportação.
 
-- Extração;
-- Padronização;
-- Conciliação;
-- Exportação.
+### `scripts/ia/`
 
-### `src/ia/`
-
-Responsável pela camada de inteligência:
-
-- Feature Engineering;
-- Análise;
-- Detecção de anomalias;
-- Explicabilidade.
-
-### `src/bi/`
-
-Responsável pela preparação dos dados e indicadores destinados ao dashboard.
-
-### `src/utils/`
-
-Funções auxiliares e componentes de suporte.
-
-### `pipeline_main.py`
-
-Orquestração do fluxo principal.
+Camada de inteligência: feature engineering, detecção de anomalias, explicabilidade (SHAP), reconciliação,
+recomendações e geração de insights.
 
 ---
 
@@ -583,11 +464,9 @@ Orquestração do fluxo principal.
 
 | Documento | Conteúdo |
 |---|---|
-| [`RPA_Documentacao_Plano_Fallback_v1.pdf`](RPA_Documentacao_Plano_Fallback_v1.pdf) | Documentação do plano de fallback manual (v1) |
-| [`RPA.rar`](RPA.rar) → `docs/arquitetura.md`, `docs/governanca.md`, `docs/backlog_sprint.md`, `docs/case_final.pdf` | Arquitetura, governança, backlog e case final |
-| [`RPA.rar`](RPA.rar) → `governance/` | BPMN AS-IS / TO-BE, riscos e controles, dicionário de dados, backlogs e board das sprints |
-| [`RPA.rar`](RPA.rar) → `logs/` | Logs de execução do RPA, da IA e do pipeline |
-| [`ci.yml`](ci.yml) | Definição de CI versionada na raiz (fora de `.github/workflows/`, portanto não é executada pelo GitHub Actions) |
+| [`docs/RPA_Documentacao_Plano_Fallback_v1.pdf`](docs/RPA_Documentacao_Plano_Fallback_v1.pdf) | Documentação do plano de fallback manual (v1) |
+| [`json/`](json/) | Estrutura do projeto exportada do Notion e do Data Studio |
+| [`.github/workflows/ci.yml`](.github/workflows/ci.yml) | Pipeline de CI executado pelo GitHub Actions |
 
 ---
 
@@ -598,7 +477,10 @@ Orquestração do fluxo principal.
 - Os modelos de detecção de anomalias dependem das características dos dados;
 - A cobertura automatizada depende das regras implementadas;
 - O projeto não representa uma implantação contábil corporativa real;
-- Integrações com sistemas externos podem exigir adaptações.
+- Integrações com sistemas externos podem exigir adaptações;
+- Os artefatos de governança (BPMN AS-IS/TO-BE, planilhas de riscos e backlog), o dashboard e os módulos `rpa/` e `utils/`
+  existiam apenas como arquivos vazios no pacote original e não estão versionados;
+- Não há testes automatizados; o CI verifica compilação, erros de lint graves e a integridade dos notebooks.
 
 ---
 

@@ -1,0 +1,132 @@
+{
+    "name": "Projeto RPA + IA - Dashboard",
+    "pages": [
+        {
+            "name": "Resumo Executivo",
+            "cards": [
+                {
+                    "title": "Tempo Poupado",
+                    "type": "scorecard",
+                    "source": "RPA",
+                    "field": "tempo_poupado"
+                },
+                {
+                    "title": "Taxa de Erro",
+                    "type": "scorecard",
+                    "source": "RPA",
+                    "field": "taxa_erro"
+                },
+                {
+                    "title": "Confiabilidade",
+                    "type": "scorecard",
+                    "source": "RPA",
+                    "field": "confiabilidade"
+                },
+                {
+                    "title": "Acur\u00e1cia IA",
+                    "type": "scorecard",
+                    "source": "IA",
+                    "field": "acuracia"
+                },
+                {
+                    "title": "Inconsist\u00eancias Detectadas",
+                    "type": "scorecard",
+                    "source": "IA",
+                    "field": "anomalias_detectadas"
+                }
+            ]
+        },
+        {
+            "name": "Performance do Processo",
+            "charts": [
+                {
+                    "title": "Tempo M\u00e9dio por Sprint",
+                    "type": "bar",
+                    "source": "RPA",
+                    "x_field": "sprint",
+                    "y_field": "tempo_medio"
+                },
+                {
+                    "title": "Taxa de Erro ao Longo do Tempo",
+                    "type": "line",
+                    "source": "RPA",
+                    "x_field": "data",
+                    "y_field": "taxa_erro"
+                },
+                {
+                    "title": "Heatmap de Anomalias",
+                    "type": "heatmap",
+                    "source": "IA",
+                    "x_field": "tipo_anomalia",
+                    "y_field": "count"
+                }
+            ]
+        },
+        {
+            "name": "IA Cognitiva",
+            "charts": [
+                {
+                    "title": "Distribui\u00e7\u00e3o de Anomalias vs Score de Risco",
+                    "type": "scatter",
+                    "source": "IA",
+                    "x_field": "score",
+                    "y_field": "anomalias_detectadas"
+                },
+                {
+                    "title": "Tabela de Anomalias",
+                    "type": "table",
+                    "source": "IA",
+                    "fields": [
+                        "anomalia",
+                        "score",
+                        "sprint",
+                        "data"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Logs e Detalhes Operacionais",
+            "charts": [
+                {
+                    "title": "Tabela de Logs",
+                    "type": "table",
+                    "source": "RPA",
+                    "fields": [
+                        "entrada",
+                        "saida",
+                        "status",
+                        "tempo_execucao"
+                    ]
+                },
+                {
+                    "title": "Comparativo Antes x Depois",
+                    "type": "column",
+                    "source": "RPA",
+                    "x_field": "sprint",
+                    "y_field": "tempo_antes_depois"
+                }
+            ]
+        },
+        {
+            "name": "Storytelling / Impacto",
+            "charts": [
+                {
+                    "title": "Tempo Poupado vs Erros Evitados",
+                    "type": "combo",
+                    "source": "RPA",
+                    "x_field": "sprint",
+                    "y_fields": [
+                        "tempo_poupado",
+                        "erros_evitados"
+                    ]
+                },
+                {
+                    "title": "Mini-an\u00e1lise",
+                    "type": "text",
+                    "content": "Resumo do impacto e insights obtidos com a automa\u00e7\u00e3o RPA + IA."
+                }
+            ]
+        }
+    ]
+}

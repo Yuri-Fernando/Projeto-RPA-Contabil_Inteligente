@@ -1,0 +1,156 @@
+{
+    "name": "Projeto RPA + IA com Governan\u00e7a e BI",
+    "type": "board",
+    "columns": [
+        "To Do",
+        "Doing",
+        "Done"
+    ],
+    "items": [
+        {
+            "name": "Sprint 1 \u2013 Governan\u00e7a e Diagn\u00f3stico",
+            "column": "To Do",
+            "properties": {
+                "Dura\u00e7\u00e3o": "1 dia",
+                "Objetivo": "Entender o processo atual, mapear gargalos e estruturar governan\u00e7a do projeto.",
+                "Atividades": [
+                    "Mapear processo AS IS no Bizagi ou Draw.io",
+                    "Identificar gargalos (tempo, retrabalho, erros)",
+                    "Definir KPIs: tempo m\u00e9dio, taxa de erro, confiabilidade",
+                    "Montar comit\u00ea de governan\u00e7a (simulado) com pap\u00e9is e responsabilidades",
+                    "Documentar fluxo TO BE com automa\u00e7\u00e3o prevista"
+                ],
+                "Entreg\u00e1veis": [
+                    "Diagrama BPMN (AS IS / TO BE)",
+                    "Documento de governan\u00e7a (pap\u00e9is, metas, indicadores)"
+                ],
+                "Checklist": [
+                    "Processo mapeado",
+                    "Gargalos identificados",
+                    "KPIs definidos",
+                    "Estrutura de governan\u00e7a simulada"
+                ]
+            }
+        },
+        {
+            "name": "Sprint 2 \u2013 Automa\u00e7\u00e3o Operacional (RPA Base)",
+            "column": "To Do",
+            "properties": {
+                "Dura\u00e7\u00e3o": "2 dias",
+                "Objetivo": "Criar o rob\u00f4 que executa a concilia\u00e7\u00e3o automaticamente.",
+                "Atividades": [
+                    "Selecionar ferramenta (UiPath, Power Automate, ou Python)",
+                    "Implementar automa\u00e7\u00e3o: leitura de planilhas, extra\u00e7\u00e3o ERP mock",
+                    "Padronizar dados (Pandas) e comparar lan\u00e7amentos",
+                    "Gerar logs e relat\u00f3rio final (CSV/Excel)",
+                    "Medir tempo de execu\u00e7\u00e3o antes/depois"
+                ],
+                "Entreg\u00e1veis": [
+                    "Script/Bot funcional",
+                    "Log de execu\u00e7\u00e3o + relat\u00f3rio de concilia\u00e7\u00e3o"
+                ],
+                "Checklist": [
+                    "Script executando concilia\u00e7\u00e3o",
+                    "Logs e tempos registrados",
+                    "Resultados comparativos \u201cantes/depois\u201d"
+                ]
+            }
+        },
+        {
+            "name": "Sprint 3 \u2013 Intelig\u00eancia Artificial (IA Cognitiva)",
+            "column": "To Do",
+            "properties": {
+                "Dura\u00e7\u00e3o": "2 dias",
+                "Objetivo": "Adicionar IA pra detectar inconsist\u00eancias automaticamente.",
+                "Atividades": [
+                    "Criar dataset com lan\u00e7amentos hist\u00f3ricos",
+                    "Implementar modelo de anomaly detection (IsolationForest / PyCaret)",
+                    "Integrar modelo ao output do RPA",
+                    "Gerar relat\u00f3rio de anomalias + score de risco",
+                    "Validar previs\u00f5es manualmente (simula\u00e7\u00e3o)"
+                ],
+                "Entreg\u00e1veis": [
+                    "Script IA integrado",
+                    "Relat\u00f3rio de anomalias com acur\u00e1cia estimada"
+                ],
+                "Checklist": [
+                    "Dataset pronto",
+                    "Modelo treinado",
+                    "Resultados de previs\u00e3o registrados",
+                    "IA conectada ao fluxo RPA"
+                ]
+            }
+        },
+        {
+            "name": "Sprint 4 \u2013 Governan\u00e7a \u00c1gil e Scrum",
+            "column": "To Do",
+            "properties": {
+                "Dura\u00e7\u00e3o": "Paralela",
+                "Objetivo": "Aplicar gest\u00e3o \u00e1gil pra estruturar execu\u00e7\u00e3o e entregas.",
+                "Atividades": [
+                    "Criar backlog com tarefas de cada sprint",
+                    "Simular pap\u00e9is: PO, Dev, Stakeholder",
+                    "Configurar Trello / Notion board (To Do \u2192 Doing \u2192 Done)",
+                    "Registrar 2 sprints simuladas com retrospectiva curta",
+                    "Documentar aprendizados e ajustes"
+                ],
+                "Entreg\u00e1veis": [
+                    "Print do board com tarefas conclu\u00eddas",
+                    "Relat\u00f3rio breve de retrospectiva"
+                ],
+                "Checklist": [
+                    "Board configurado",
+                    "Sprints documentadas",
+                    "Relat\u00f3rio de aprendizado criado"
+                ]
+            }
+        },
+        {
+            "name": "Sprint 5 \u2013 Business Intelligence (BI)",
+            "column": "To Do",
+            "properties": {
+                "Dura\u00e7\u00e3o": "2 dias",
+                "Objetivo": "Mostrar o impacto com visualiza\u00e7\u00e3o executiva.",
+                "Atividades": [
+                    "Conectar dados do RPA e IA (CSV, Excel, BD)",
+                    "Criar dashboard no Power BI / Google Data Studio",
+                    "Exibir: tempo poupado, erros detectados, acur\u00e1cia, curva de aprendizado",
+                    "Incluir comparativo antes/depois e impacto financeiro"
+                ],
+                "Entreg\u00e1veis": [
+                    "Dashboard completo",
+                    "Print + mini-an\u00e1lise executiva"
+                ],
+                "Checklist": [
+                    "Dashboard criado",
+                    "KPIs apresentados",
+                    "Comparativos prontos"
+                ]
+            }
+        },
+        {
+            "name": "Sprint 6 \u2013 Case Final e Pitch",
+            "column": "To Do",
+            "properties": {
+                "Dura\u00e7\u00e3o": "1 dia",
+                "Objetivo": "Consolidar o projeto como case profissional e portf\u00f3lio.",
+                "Atividades": [
+                    "Criar storytelling: Desafio \u2192 A\u00e7\u00e3o \u2192 Resultado",
+                    "Montar pitch de 90 segundos (voz ou texto)",
+                    "Escrever case t\u00e9cnico (2 p\u00e1ginas) com dados e resultados",
+                    "Publicar resumo no LinkedIn com vis\u00e3o estrat\u00e9gica"
+                ],
+                "Entreg\u00e1veis": [
+                    "Pitch (texto e roteiro)",
+                    "Documento t\u00e9cnico / PDF",
+                    "Post LinkedIn (vers\u00e3o resumida)"
+                ],
+                "Checklist": [
+                    "Case finalizado",
+                    "Pitch pronto",
+                    "Material post\u00e1vel"
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Instalar flake8
+        run: python -m pip install flake8
+
+      - name: Compilar os módulos Python
+        run: python -m compileall -q scripts
+
+      - name: Lint (erros de sintaxe e nomes indefinidos)
+        run: flake8 scripts --count --select=E9,F63,F7,F82 --show-source --statistics
+
+      - name: Validar JSON dos notebooks e exportações
+        run: |
+          python - <<'EOF'
+          import json, pathlib
+          files = list(pathlib.Path(".").rglob("*.ipynb")) + list(pathlib.Path("json").rglob("*.json"))
+          for f in files:
+              json.loads(f.read_text(encoding="utf-8"))
+          print(f"{len(files)} arquivos JSON válidos")
+          EOF
