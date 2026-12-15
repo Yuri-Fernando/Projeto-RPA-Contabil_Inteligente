@@ -432,9 +432,9 @@ Projeto-RPA-Contabil_Inteligente/
 │       ├── reconciliacao.py
 │       ├── recomendacao.py
 │       └── insights.py
-├── json/                                   # exportações de planejamento (Notion e Data Studio)
+├── json/                                   # exportações Notion e Data Studio
 ├── docs/                                   # plano de fallback (PDF) e capturas de tela
-├── .github/workflows/ci.yml                # CI: compileall + flake8 + validação de notebooks
+├── .github/workflows/ci.yml                # compileall + flake8 + notebooks
 ├── requirements.txt
 ├── .env.example                            # só nomes de variáveis (RPA_DATA_DIR)
 ├── LICENSE
